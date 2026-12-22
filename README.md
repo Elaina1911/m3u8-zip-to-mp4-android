@@ -55,3 +55,5 @@ GitHub Actions 需要配置以下 Repository Secrets：
 `98:FB:72:37:4A:3E:C0:CB:3B:C1:9E:55:3A:44:6B:A5:4E:0A:3E:9D:5D:3A:AF:99:03:76:65:E4:60:09:07:95`
 
 > keystore 私钥不得提交到公开仓库。请离线保留备份；丢失后将无法继续给已经安装正式签名版本的用户做覆盖升级。
+
+配置上述 Secrets 后，可通过 Actions 手动触发正式签名构建。
